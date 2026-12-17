@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.exe
+*.dll
+*.wwu
+*.wproj
+*.wsettings
+*.bnk
+*.wav
+.wwise-zh-cn.json
+knownInstalls.json
+install-entry.json
